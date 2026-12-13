@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.scrapebeaver/mcp",
+  "title": "ScrapeBeaver",
+  "description": "Google Search, News, Images, Videos, AI Overview and ChatGPT, Gemini, Meta AI answers as JSON",
+  "websiteUrl": "https://scrapebeaver.com",
+  "icons": [
+    {
+      "src": "https://scrapebeaver.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.scrapebeaver.com/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Your ScrapeBeaver API key. Free plan: 100 credits a month at scrapebeaver.com",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
