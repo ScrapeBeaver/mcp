@@ -61,7 +61,7 @@ claude mcp add --transport http scrapebeaver https://api.scrapebeaver.com/mcp \
 
 ### Cline
 
-`cline_mcp_settings.json`:
+In Cline, click the **MCP Servers** icon, open **Configure**, then **Configure MCP Servers**. Cline opens its own `cline_mcp_settings.json` (in Cline 4: `~/.cline/data/settings/cline_mcp_settings.json`). Add the server there, not to a new file in your project, and save:
 
 ```json
 {
@@ -74,6 +74,8 @@ claude mcp add --transport http scrapebeaver https://api.scrapebeaver.com/mcp \
   }
 }
 ```
+
+`scrapebeaver` then shows up under **Installed** with 8 tools.
 
 ### Codex
 
